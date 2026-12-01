@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Ganti dengan URL domain setelah website live (misal https://mirzacell.pages.dev/sitemap.xml)
-Sitemap: https://GANTI-DOMAIN-ANDA/sitemap.xml
+Sitemap: https://mirzacell.my.id/sitemap.xml

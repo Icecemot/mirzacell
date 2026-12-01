@@ -17,14 +17,22 @@ Website profil toko serba ada Mirzacell — tema hangat & ramah, responsif, siap
 │   └── img/             → semua foto
 ```
 
-## Yang Perlu Diganti Sebelum Live
+## Status & Informasi Live
+
+| Item | Nilai |
+|---|---|
+| Domain | https://mirzacell.my.id |
+| WhatsApp | 0812-6294-4771 |
+| Alamat | Jl. Roman, Mulyoarjo, Gedog Wetan, Kec. Turen, Kabupaten Malang, Jawa Timur 65175 (RT 02 / RW 02) |
+| Jam buka | Setiap hari 07.00 – 21.00 |
+
+## Yang Masih Bisa Diganti
 
 | Apa | Di mana |
 |---|---|
 | Nomor WhatsApp | `assets/js/main.js` → cari `WA_NUMBER` |
-| Alamat toko | `index.html` → cari `[Alamat Toko Mirzacell]` |
+| Alamat toko | `index.html` → cari "Jl. Roman" |
 | Jam buka | `index.html` (tabel jam) & `assets/js/main.js` (cari `h >= 7 && h < 21`) |
-| Domain di sitemap | `sitemap.xml` & `robots.txt` → ganti `GANTI-DOMAIN-ANDA` |
 | Ganti foto | timpa file di `assets/img/` dengan nama file yang sama |
 
 ## Cara Deploy ke Cloudflare Pages (via GitHub)
@@ -47,12 +55,10 @@ Website profil toko serba ada Mirzacell — tema hangat & ramah, responsif, siap
    - Settings: **Framework preset** = `None`, **Build command** = kosong, **Output directory** = `/`
    - Klik **Save and Deploy** — selesai! 🎉
 
-3. **Website langsung live** di `https://mirzacell.pages.dev`
+3. **Website langsung live** di `https://mirzacell.my.id`
 
 4. **Update berikutnya**: cukup edit file → `git add .` → `git commit` → `git push`. Cloudflare otomatis deploy ulang.
 
-## Cara Pasang Domain Custom (mirzacell.my.id)
+## Domain Custom (sudah aktif)
 
-1. Di Cloudflare: **Workers & Pages** → project kamu → tab **Custom domains** → **Set up a custom domain** → masukkan `mirzacell.my.id`
-2. Ikuti instruksi DNS yang muncul (domain harus dikelola di Cloudflare DNS)
-3. Tunggu beberapa menit sampai SSL aktif
+Domain `mirzacell.my.id` sudah terpasang di Cloudflare Pages dengan SSL otomatis. Untuk menambah subdomain lain (misal `www`), tambahkan di tab Custom domains project.
