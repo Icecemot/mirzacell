@@ -3,7 +3,7 @@
 // GANTI NOMOR DI SINI: ubah 6281234567890 menjadi nomor toko
 // (format: 62 + nomor HP tanpa angka 0 di depan)
 // ══════════════════════════════════════════════════════════
-const WA_NUMBER = '6281234567890';
+const WA_NUMBER = '6281262944771';
 const waLink = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent('Halo Mirzacell, saya mau bertanya 🙏');
 document.getElementById('btn-wa-main').href = waLink;
 document.getElementById('btn-wa-float').href = waLink;
